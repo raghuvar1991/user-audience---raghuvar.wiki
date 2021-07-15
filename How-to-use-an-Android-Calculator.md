@@ -8,4 +8,4 @@
 
 * In Apps tab(If necessary) -> Tools folder -> Calculator
 
-
+![Apps Screen - Calculator App](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/cal1.jpg)
