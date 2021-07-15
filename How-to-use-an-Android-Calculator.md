@@ -10,3 +10,8 @@
 
 ![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/75e3e940b0bd9088d4907e8ec95fad351486205c/screen%20apps.jpg)
 
+* Click on the Calculator Icon
+* Now calculator is ready to calculate the numbers
+
+![Calculator Screen Display](https://github.com/raghuvar1991/user-audience---raghuvar/commit/d189e740d0ab69cda02b1df134d6d542fe2ec12d)
+
