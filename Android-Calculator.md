@@ -15,7 +15,7 @@ This document is prepared for general audience who wish to know about the Androi
 4.	After App gets installed, tap Open
 
 ***
-`**Note: Install from google play store  or use the inbuilt calculator app on android 6.0 and up versions.**`
+`Note: Install from google play store  or use the inbuilt calculator app on android 6.0 and up versions.`
 ***
 ### Important Key points
 **Delete/Clear:**
