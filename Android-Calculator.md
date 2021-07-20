@@ -32,6 +32,8 @@ This document is prepared for general audience who wish to know about the Androi
 
 ![CALC APP](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20APP.jpg)
 
+2. Calculator Home screen appears as shown below.
+
 
 
 
