@@ -47,12 +47,12 @@ This document is prepared for general audience who wish to know about the Androi
 * Adding two numbers (Addition)
 To add numbers, follow below steps:
 1. Enter the first number.
-2. Tap  .
+2. Tap ![CALC ADDITION ICON](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20ICON.jpg) .
 3. Enter the second number
-4. Tap  .
+4. Tap  ![CALC EQUALS ICON](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20EQUALS%20ICON.png).
 5. Result gets appears. 
 
-
+![CALC ADDITION VIEW](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20VIEW.jpg)  ➡ ![CALC ADDITION VALUE](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20VALUE.jpg)
 
 
 
