@@ -54,6 +54,13 @@ To add numbers, follow below steps:
 
 ![CALC ADDITION VIEW](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20VIEW.jpg)  ➡ ![CALC ADDITION VALUE](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20VALUE.jpg)
 
+***
+## Advanced features in Android Calculator
+   User can calculate advanced calculation conversions by using latest features like Speed Conversion, Weight Conversions etc.
+* To operate Advanced conversions, follow below steps.
+1. On the Calculator Home screen, tap Menu bar icon ![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDTIONAL%20ICONS.jpg)
+
+![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20ICON.jpg)
 
 
 
