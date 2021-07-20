@@ -60,7 +60,19 @@ To add numbers, follow below steps:
 * To operate Advanced conversions, follow below steps.
 1. On the Calculator Home screen, tap Menu bar icon ![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDTIONAL%20ICONS.jpg)
 
-![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDITION%20ICON.jpg)
+![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDTIONAL%20ICON%20VIEW.jpg)
+
+2. Advanced feature options get open as shown below.
+
+![](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20ADDTIONAL%20VIEWS.jpg)
+
+* Tap Cancel to redirect Calculate Home screen.
+
+***
+**Note:** User wants to perform advanced conversions, just need to tap on the respective conversion and use it according to analysis.
+***
+
+
 
 
 
