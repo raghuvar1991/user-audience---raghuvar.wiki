@@ -12,8 +12,10 @@ This document is prepared for general audience who wish to know about the Androi
 1.	Open the Google Play Store application.
 2.	On the search bar type Calculator. The list of calculator applications appears. Select desired app. 
 3.	Tap Install to install the application.
-4.	After App gets installed, tap Open.
+4.	After App gets installed, tap Open
 
-
+***
+`**Note: Install from google play store  or use the inbuilt calculator app on android 6.0 and up versions.**`
+***
 
 
