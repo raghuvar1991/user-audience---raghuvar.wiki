@@ -26,5 +26,12 @@ This document is prepared for general audience who wish to know about the Androi
 * To copy a result, touch and hold it.
 * To paste a result, touch and hold its automatically shows paste option, tap Paste where you want to paste.
 
+***
+## To Use Android Calculator App
+1. On the Home screen, tap Calculator App as shown below.
+
+![CALC APP](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CALC%20APP.jpg)
+
+
 
 
