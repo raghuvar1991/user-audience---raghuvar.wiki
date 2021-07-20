@@ -36,7 +36,9 @@ This document is prepared for general audience who wish to know about the Androi
 
 ![CALC HOME SCREEN](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CLAC%20HOME%20SCREEN.jpg)
 
-3. 
+3. On the Calculator Home screen, now you can type the numbers using operations like addition, subtraction, division and multiplication as whatever calculation you need to do.
+
+### EXAMPLES
 
 
 
