@@ -49,6 +49,9 @@ To add numbers, follow below steps:
 1. Enter the first number.
 2. Tap  .
 3. Enter the second number
+4. Tap  .
+5. Result gets appears. 
+
 
 
 
