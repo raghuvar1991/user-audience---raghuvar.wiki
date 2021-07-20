@@ -34,6 +34,10 @@ This document is prepared for general audience who wish to know about the Androi
 
 2. Calculator Home screen appears as shown below.
 
+![CALC HOME SCREEN](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/CLAC%20HOME%20SCREEN.jpg)
+
+3. 
+
 
 
 
