@@ -19,8 +19,8 @@ This document is prepared for general audience who wish to know about the Androi
 ***
 ### Important Key points
 **Delete/Clear:**
-* To delete part of an entry, tap. 
-* To clear all entry or to clear a final result, tap.
+* To delete part of an entry, tap![Delete Button](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/delete%20button.jpg).
+* To clear all entry or to clear a final result, tap![Clear Button](https://github.com/raghuvar1991/user-audience---raghuvar/blob/main/Clear%20button.jpg).
 
 **Copy/Paste:**
 * To copy a result, touch and hold it.
