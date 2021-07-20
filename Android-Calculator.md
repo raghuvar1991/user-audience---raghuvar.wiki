@@ -17,5 +17,14 @@ This document is prepared for general audience who wish to know about the Androi
 ***
 `**Note: Install from google play store  or use the inbuilt calculator app on android 6.0 and up versions.**`
 ***
+### Important Key points
+**Delete/Clear:**
+* To delete part of an entry, tap. 
+* To clear all entry or to clear a final result, tap.
+
+**Copy/Paste:**
+* To copy a result, touch and hold it.
+* To paste a result, touch and hold its automatically shows paste option, tap Paste where you want to paste.
+
 
 
