@@ -38,7 +38,18 @@ This document is prepared for general audience who wish to know about the Androi
 
 3. On the Calculator Home screen, now you can type the numbers using operations like addition, subtraction, division and multiplication as whatever calculation you need to do.
 
-### EXAMPLES
+***
+**Note:** Users can download latest versions of calculator or advanced calculators from Play Store on Android if required.
+
+***
+
+### Examples:
+* Adding two numbers (Addition)
+To add numbers, follow below steps:
+1. Enter the first number.
+2. Tap  .
+3. Enter the second number
+
 
 
 
